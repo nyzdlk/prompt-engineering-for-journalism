@@ -10,12 +10,6 @@ The systems here are not theoretical. They were built inside an active newsroom,
 
 ## What's inside
 
-### Editorial Rule System (current work)
-
-A rule system for writing and auditing TV news with AI, used with Claude, ChatGPT and Gemini. One master rule file generates three profiles: story writing, wall graphics and audit. It has 36 red-line rules, a script with 77 mechanical checks for stories and 11 for wall graphics, 47 gold-standard example stories, and a test suite that every rule change must pass.
-
-Full write-up: [Editorial Rule System](editorial-rule-system/README.md).
-
 ### The Seven-Step Framework
 
 A methodology for designing AI systems in high-accountability environments:
@@ -59,7 +53,7 @@ How this is measured: every story I write goes to the copy desk, which edits it 
 
 ## How to use
 
-The Unified Journalist System folder contains the full system prompts; copy one into the relevant platform's system instructions field. The Seven-Step Framework and AI System Architecture folders contain write-ups only; their prompts are not published here. The Editorial Rule System folder documents the rules, the checks and the test method.
+The Unified Journalist System folder contains the full system prompts; copy one into the relevant platform's system instructions field. The Seven-Step Framework and AI System Architecture folders contain write-ups only; their prompts are not published here.
 
 ## Background
 
