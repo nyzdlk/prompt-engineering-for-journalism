@@ -1,0 +1,14 @@
+# OS and editor leftovers
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+*~
+*.swp
+*.swo
+*.tmp
+*.bak
+.idea/
+.vscode/

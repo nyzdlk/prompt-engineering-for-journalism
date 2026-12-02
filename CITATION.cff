@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: If you use this work, please cite it as below.
+title: Prompt Engineering for Journalism
+authors:
+  - family-names: Dölek
+    given-names: Niyazi
+    alias: nyzdlk
+license: MIT
+repository-code: "https://github.com/nyzdlk/prompt-engineering-for-journalism"
+abstract: "Prompt architectures and editorial frameworks for AI-assisted news production."
+keywords:
+  - journalism
+  - prompt-engineering
+  - newsroom
+  - editorial
+  - artificial-intelligence
