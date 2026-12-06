@@ -12,7 +12,7 @@ The architecture is built on the principle that different editorial tasks requir
 
 Daily and weekly briefing engine. Scans Tier 2–3 international publications (Washington Post, The Atlantic, The New Yorker, Vogue, GQ, Vanity Fair, etc.) for the day's most important stories. Produces structured output with source, date, content summary, and reliability tag.
 
-Triggers: `MOD: GÜNLÜK`, `MOD: TÜRKİYE`, `MOD: HAFTALİK`
+Triggers: `MOD: GÜNLÜK`, `MOD: TÜRKİYE`, `MOD: HAFTALIK`
 
 ### DISCOURSE_MAP — Discourse and Gap Analyst
 

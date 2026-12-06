@@ -33,6 +33,8 @@ Three platform variants (reference; current work uses Claude and ChatGPT):
 - Grok (real-time X access)
 - Perplexity (citation engine + academic search)
 
+Full write-up: [Unified Journalist System](unified-journalist-system/README.md).
+
 ### AI System Architecture for Cultural Journalism
 
 Four interconnected systems for cultural reporting workflows:
@@ -40,6 +42,8 @@ Four interconnected systems for cultural reporting workflows:
 - DISCOURSE_MAP (discourse and gap analysis)
 - THOUGHT_FORGE (idea-to-draft pipeline)
 - RED_TEAM (decision stress testing)
+
+Full write-up: [AI System Architecture for Cultural Journalism](ai-system-architecture/README.md).
 
 ## Measured outcomes
 

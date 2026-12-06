@@ -2,15 +2,22 @@
 
 This file records changes to the public repository `nyzdlk/prompt-engineering-for-journalism`.
 Dates below are taken from git commit timestamps and are written in Europe/Istanbul (UTC+3).
-Version strings are copied from folder READMEs already on `main`. No version number and no release date has been invented. There are no GitHub releases and no git tags on this repository as of 2 December 2026.
+Version strings are copied from folder READMEs already on `main`. No version number and no release date has been invented. There are no GitHub releases and no git tags on this repository as of 6 December 2026.
 
-## Unreleased
+## 6 December 2026
 
-Proposed structural fixes (not yet on GitHub):
+- Root `README.md`: add folder links for Unified Journalist System and AI System Architecture, matching the existing Seven-Step Framework link. The section text is unchanged.
+- `ai-system-architecture/README.md`: correct the trigger typo `HAFTALİK` to `HAFTALIK` (the Turkish word is haftalık).
+- This changelog: move the 2 December items out of Unreleased, because those changes were already on `main`.
 
-- Root `README.md`: remove the Editorial Rule System section and the link to `editorial-rule-system/README.md`, which is not on the live `main` branch. The Seven-Step Framework, Unified Journalist System and AI System Architecture sections are unchanged.
-- `ai-system-architecture/README.md`: stop listing platform files (`main-system.md`, `chatgpt.md`, `claude.md`, `gemini.md`) that are not in the repository. The documented design and the v4.1 version notes are unchanged.
-- Add this `CHANGELOG.md`, a `CITATION.cff`, and a `.gitignore`.
+## 2 December 2026
+
+Commits on `main` (author name in these commits: `nyzdlk`). Timestamps are Europe/Istanbul.
+
+- `09b8a234` (08:07) — Remove the Editorial Rule System section and the link to `editorial-rule-system/README.md` from the root README. The Seven-Step Framework, Unified Journalist System and AI System Architecture sections were left in place.
+- `df3eaeb6` (08:09) — `ai-system-architecture/README.md`: stop listing platform files (`main-system.md`, `chatgpt.md`, `claude.md`, `gemini.md`) that are not in the repository. The documented design and the v4.1 version notes are unchanged.
+- `23652a38` (08:12) — Fix character encoding in the architecture README (restore UTF-8 characters).
+- `ffcc116f` (08:15) — Add this `CHANGELOG.md`, a `CITATION.cff`, and a `.gitignore`.
 
 ## 24 November 2026
 
@@ -36,7 +43,7 @@ First public commits on this repository (author name in these commits: Niyazi D�
 
 ## Documented component versions (no git tags yet)
 
-These strings are already in folder READMEs on current `main` (commit `071ef857`). The READMEs do not give a date for when each version was cut, so no date is assigned here.
+These strings are already in folder READMEs on current `main`. The READMEs do not give a date for when each version was cut, so no date is assigned here.
 
 - `unified-journalist-system`: **v9.0** (folder README). That README also records earlier drift (UNIFIED v8.0 + platform v4.0) and says v9.0 unifies the version line.
 - `ai-system-architecture`: **v4.1** (folder README). The same file lists earlier versions, without dates: v4.0, v3.0, v2.0.
